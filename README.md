@@ -2,11 +2,14 @@
 
 Écran d'accueil Android au style des téléphones à touches des années 2000, avec à terme une commande vocale hors ligne pour ouvrir les applis et les menus. Testé sur Galaxy S25.
 
-## État (v0.1.0)
+## État (v0.2.0)
 
-- Écran LCD jaune-vert avec date et heure
-- Touches « Aller à » (téléphone), « Menu » (liste des applis), « Réglages »
-- Logique T9 testée (pas encore branchée à l'interface)
+- Écran LCD en haut, clavier de téléphone dessiné en bas (touches contextuelles, appel, raccrocher, pavé directionnel, 0-9, * et #), avec vibration
+- Accueil : date, heure, batterie
+- « Aller à » : Internet, Appareil photo, Snake (bientôt), Personnaliser (3 thèmes LCD), Quitter le launcher
+- « Menu » : grille d'icônes de toutes les applis, navigation au pavé
+- Recherche T9 : taper des chiffres filtre les applis ; touche verte = ouvrir, ou composer le numéro si aucune appli
+- Retour : remonte d'un niveau, ne quitte jamais l'accueil
 
 ## Installer sur le téléphone
 
@@ -35,7 +38,7 @@ gradle assembleDebug       # APK dans app/build/outputs/apk/debug/
 ## Feuille de route
 
 1. Squelette, CI, release automatique (fait)
-2. Écran rétro complet : barre d'état, clavier, vibration
+2. Écran rétro complet : clavier, menus, grille, T9 (fait)
 3. Menus, raccourcis réglages, lampe torche
 4. Recherche T9
 5. Commande vocale v1 (reconnaissance Android)
