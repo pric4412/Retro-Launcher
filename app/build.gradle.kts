@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "fr.nokialauncher.app"
+    namespace = "fr.retrolauncher.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "fr.nokialauncher.app"
+        applicationId = "fr.retrolauncher.app"
         minSdk = 29
         targetSdk = 35
         versionCode = 1

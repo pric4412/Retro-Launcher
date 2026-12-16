@@ -1,4 +1,4 @@
-package fr.nokialauncher.app
+package fr.retrolauncher.app
 
 import android.content.ActivityNotFoundException
 import android.content.Intent
@@ -44,7 +44,7 @@ import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
-private val FondLcd = Color(0xFFC3C95B)   // jaune-vert de l'écran Nokia
+private val FondLcd = Color(0xFFC3C95B)   // jaune-vert des écrans LCD rétro
 private val PixelLcd = Color(0xFF1E2410)  // pixels sombres
 private val Coque = Color(0xFF111111)     // corps du téléphone
 
@@ -115,7 +115,7 @@ fun TexteLcd(texte: String, taille: TextUnit, modifier: Modifier = Modifier) {
 @Composable
 fun Logo() {
     Text(
-        "NOKIA",
+        "RETRO",
         color = Color.White,
         fontSize = 22.sp,
         fontWeight = FontWeight.Bold,

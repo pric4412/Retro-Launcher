@@ -19,7 +19,7 @@ Plan B : `adb install -r retro-launcher.apk` (débogage sans fil + Termux).
 ## Revenir à l'écran Samsung
 
 Paramètres > Applications > Choisir les applications par défaut > Écran d'accueil > One UI Home.
-Ou désinstaller : `adb uninstall fr.nokialauncher.app`.
+Ou désinstaller : `adb uninstall fr.retrolauncher.app`.
 
 ## Compiler
 
@@ -35,7 +35,7 @@ gradle assembleDebug       # APK dans app/build/outputs/apk/debug/
 ## Feuille de route
 
 1. Squelette, CI, release automatique (fait)
-2. Écran Nokia complet : barre d'état, clavier, vibration
+2. Écran rétro complet : barre d'état, clavier, vibration
 3. Menus, raccourcis réglages, lampe torche
 4. Recherche T9
 5. Commande vocale v1 (reconnaissance Android)

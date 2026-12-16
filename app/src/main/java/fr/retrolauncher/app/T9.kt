@@ -1,4 +1,4 @@
-package fr.nokialauncher.app
+package fr.retrolauncher.app
 
 import java.text.Normalizer
 
